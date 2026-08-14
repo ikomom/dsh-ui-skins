@@ -1,0 +1,7 @@
+# dsh-ui-skins bundle patch: mounts the plugin into a profile layer stack.
+# Users can disable it in their own profile patch with the same id:
+#   - id: ui-theme-skins
+#     disabled: true
+- insert:
+    - id: ui-theme-skins
+      name: '@dsh-external/dsh-ui-skins'

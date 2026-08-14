@@ -4,4 +4,4 @@
 #     disabled: true
 - insert:
     - id: ui-theme-skins
-      name: '@dsh-external/dsh-ui-skins'
+      name: '@ikonon/dsh-ui-skins'

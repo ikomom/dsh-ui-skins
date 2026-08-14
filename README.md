@@ -23,14 +23,20 @@
 
 ## 安装
 
-### 方式一：克隆后本地安装（开发/尝鲜）
+### 方式一：npm 安装（推荐）
+
+```bash
+dsh plugin --profile web add @ikonon/dsh-ui-skins
+```
+
+### 方式二：克隆后本地安装（开发/尝鲜）
 
 ```bash
 git clone https://github.com/ikomom/dsh-ui-skins.git
 dsh plugin --profile web add link:/path/to/dsh-ui-skins
 ```
 
-### 方式二：直接从 git 安装（无构建步骤，lib/ 已提交）
+### 方式三：直接从 git 安装（无构建步骤，lib/ 已提交）
 
 ```bash
 dsh plugin --profile web add git+https://github.com/ikomom/dsh-ui-skins.git
@@ -51,7 +57,7 @@ dsh --profile web --dump-config | grep ui-theme-skins
 ## 卸载
 
 ```bash
-dsh plugin --profile web remove @dsh-external/dsh-ui-skins
+dsh plugin --profile web remove @ikonon/dsh-ui-skins
 ```
 
 ## 禁用（保留安装）

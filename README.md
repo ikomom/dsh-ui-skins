@@ -26,14 +26,14 @@
 ### 方式一：克隆后本地安装（开发/尝鲜）
 
 ```bash
-git clone https://github.com/<your-name>/dsh-ui-skins.git
+git clone https://github.com/ikomom/dsh-ui-skins.git
 dsh plugin --profile web add link:/path/to/dsh-ui-skins
 ```
 
 ### 方式二：直接从 git 安装（无构建步骤，lib/ 已提交）
 
 ```bash
-dsh plugin --profile web add git+https://github.com/<your-name>/dsh-ui-skins.git
+dsh plugin --profile web add git+https://github.com/ikomom/dsh-ui-skins.git
 ```
 
 > `dsh plugin` 会把声明了 `dsh.bundle` 的依赖自动写进 profile 的 bundles 列表。
